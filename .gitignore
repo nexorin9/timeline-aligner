@@ -1,0 +1,52 @@
+# Environment and virtualenv
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and distribution
+build/
+dist/
+target/
+*.whl
+
+# Node (if any)
+node_modules/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+
+# Data and output
+data/sample_*.csv
+output/
+output_test/
+output_csv/
+output_html/
+
+# Test
+coverage/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Score and round metadata (not project metadata)
+score.json
+
+# OS
+.DS_Store
+Thumbs.db
